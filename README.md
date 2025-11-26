@@ -2,14 +2,13 @@
 
 # 
 
-# Acesta este un proiect de test pentru a exersa colaborarea in Git.
+# Acesta linie este modificata de Stefan.
 
 # 
 
 Aceasta linie a fost adaugata de Victor.
 
 Echipa noastra este formata din Elev A si Elev B.
+
 ===
-
-
 
